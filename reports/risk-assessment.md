@@ -1,4 +1,4 @@
-# Risk assessment (illustrative, not an enterprise assessment)
+# Risk assessment
 
 Scoring: likelihood (L) and impact (I) each 1–3 (low/moderate/high);
 score=L×I. Low 1–2, medium 3–4, high 6–9. Initial scores assume an analogous
