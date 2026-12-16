@@ -72,8 +72,8 @@ side of the mapping (e.g. 127.0.0.1:8081:8080).
 ## Investigation and demo
 
 1. Read the [scenario and incident report](reports/incident-response.md).
-2. Run raw JSONL inspection and SQL investigation using the
-   [hands-on lab guide](docs/lab-guide.md).
+2. Complete these steps and run raw JSONL inspection and SQL investigation using the
+   [hands-on lab guide](docs/lab-guide.md) to recreate my lab.
 3. Review [risk assessment](reports/risk-assessment.md) and the
    [remediation record](reports/remediation.md).
 
