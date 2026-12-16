@@ -1,8 +1,4 @@
 # Hands-on analyst lab and demonstration
-
-Allow 30–45 minutes for core lab plus optional tool setup. The simulation date,
-December 1, 2026 (UTC), is fixed for reproducibility.
-
 ## 1. Generate and inspect
 Run `python -m scripts.generate`. On Linux:
 
