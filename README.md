@@ -76,10 +76,6 @@ side of the mapping (e.g. 127.0.0.1:8081:8080).
    [hands-on lab guide](docs/lab-guide.md).
 3. Review [risk assessment](reports/risk-assessment.md) and the
    [remediation record](reports/remediation.md).
-4. Follow [GitHub setup](docs/github.md); review actual CodeQL, Dependabot,
-   secret protection and CI results. Capture real evidence.
-5. Adapt the [portfolio materials](docs/portfolio.md) only after you have
-   personally run and understood the project.
 
 ## Certificate alignment
 
