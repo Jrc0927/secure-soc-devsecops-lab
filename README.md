@@ -2,7 +2,7 @@
 
 A reproducible undergraduate cybersecurity capstone connecting SOC monitoring,
 incident investigation, risk management and secure software development.
-Based on the *Capstone Festival – Final Video Presentation Outline*, dated
+Based on my *Capstone Festival – Final Video Presentation Outline*, dated
 December 1, 2026 (CS Online Capstone, Certificate Track).
 
 **Training only:** all events, accounts and IP addresses are fictional. No
@@ -25,7 +25,7 @@ python -m scripts.query
 python -m unittest discover -s tests -v
 ```
 
-Expected: **15 events, 3 findings (1 high, 2 medium)**; Python produces
+Python produces
 `evidence/findings.json` and `evidence/incident.db`, while SQL prints the
 independent threshold evidence and timeline. The bundled raw log and JSON
 are synthetic evidence generated during creation. Re-running replaces the
@@ -69,13 +69,6 @@ all capabilities dropped and no new privileges. Stop with
 `docker compose down`. If port 8080 is occupied, change only the host
 side of the mapping (e.g. 127.0.0.1:8081:8080).
 
-### Optional SIEM
-
-Follow [Wazuh integration](siem/README.md) on an authorized dedicated Linux lab
-host. This is an integration with an existing manager and agent, not
-a full SIEM stack installation. The core detector uses event-time windows;
-Wazuh rules provide per-event monitoring.
-
 ## Investigation and demo
 
 1. Read the [scenario and incident report](reports/incident-response.md).
@@ -88,37 +81,6 @@ Wazuh rules provide per-event monitoring.
 5. Adapt the [portfolio materials](docs/portfolio.md) only after you have
    personally run and understood the project.
 
-## Repository map
-
-| Path | Contents |
-|---|---|
-| app/ | Flask dashboard and parameterized read-only data accessor |
-| scripts/ | deterministic generator, correlation, SQL query runner |
-| logs/ | synthetic JSONL fixture |
-| sql/ | SQLite schema and investigation queries |
-| tests/ | standard-library and Flask security tests |
-| siem/ | optional Wazuh log input and custom rules |
-| .github/ | CI, CodeQL, Dependabot and PR template |
-| docs/ | architecture diagrams, guides, portfolio |
-| reports/ | incident response, risk assessment, remediation |
-| evidence/ | generated findings, SQL and actual test output; validation checklist |
-| Dockerfile, compose.yaml | isolated dashboard deployment |
-
-## Verification at delivery
-
-| Component | Status |
-|---|---|
-| Python fixture, correlation, SQLite and read-only data access | Executed locally |
-| Automated tests | 13 passed, 6 Flask-dependent tests skipped |
-| Flask HTTP runtime | Pending; Flask could not be installed in this workspace |
-| Docker build | Pending; Docker not installed in this workspace |
-| Wazuh rules and live monitoring | Configured; not executed |
-| GitHub CI, CodeQL, Dependabot, secret protection and PR | Configured/guided; external validation pending |
-
-See [actual local test output](evidence/local-tests.txt) and
-[external validation checklist](evidence/external-validation.md). No actual
-compromise, external security scan, or production readiness is claimed.
-
 ## Certificate alignment
 
 - **Google Cybersecurity Professional Certificate:** Linux log review, SQLite,
@@ -128,5 +90,3 @@ compromise, external security scan, or production readiness is claimed.
 - **GitHub Advanced Security (GH-500):** code scanning, supply-chain review,
   secret protection guidance and remediation PR evidence.
 
-License: no license is asserted on the student's behalf. Select an appropriate
-license before public release if you have permission to do so.
