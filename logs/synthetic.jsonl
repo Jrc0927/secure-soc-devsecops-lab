@@ -1,0 +1,15 @@
+{"event_id": "E001", "event_type": "login", "lab": "soc-devsecops", "outcome": "success", "source_ip": "192.0.2.10", "synthetic": true, "timestamp": "2026-12-01T18:00:00Z", "user": "learner"}
+{"event_id": "E002", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "192.0.2.10", "synthetic": true, "timestamp": "2026-12-01T18:00:30Z", "user": "learner"}
+{"event_id": "E003", "event_type": "login", "lab": "soc-devsecops", "outcome": "success", "source_ip": "192.0.2.10", "synthetic": true, "timestamp": "2026-12-01T18:00:45Z", "user": "learner"}
+{"event_id": "E004", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:01:00Z", "user": "demo-admin"}
+{"event_id": "E005", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:01:30Z", "user": "demo-admin"}
+{"event_id": "E006", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:02:00Z", "user": "demo-admin"}
+{"event_id": "E007", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:02:30Z", "user": "demo-admin"}
+{"event_id": "E008", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:03:00Z", "user": "demo-admin"}
+{"event_id": "E009", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:03:30Z", "user": "demo-admin"}
+{"event_id": "E010", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:04:00Z", "user": "demo-admin"}
+{"event_id": "E011", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "203.0.113.8", "synthetic": true, "timestamp": "2026-12-01T18:04:10Z", "user": "reader"}
+{"event_id": "E012", "event_type": "login", "lab": "soc-devsecops", "outcome": "success", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:04:30Z", "user": "demo-admin"}
+{"event_id": "E013", "event_type": "input_validation", "lab": "soc-devsecops", "outcome": "rejected", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:04:40Z", "user": "demo-admin"}
+{"event_id": "E014", "event_type": "login", "lab": "soc-devsecops", "outcome": "success", "source_ip": "203.0.113.8", "synthetic": true, "timestamp": "2026-12-01T18:05:00Z", "user": "reader"}
+{"event_id": "E015", "event_type": "login", "lab": "soc-devsecops", "outcome": "failure", "source_ip": "198.51.100.23", "synthetic": true, "timestamp": "2026-12-01T18:12:00Z", "user": "demo-admin"}

@@ -1,0 +1,13 @@
+digraph flow {
+ graph [rankdir=TB, bgcolor="#f4f7fa",pad=0.3,fontname="DejaVu Sans",labelloc=t,label="Synthetic incident timeline and detection",fontsize=20];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",color="#41617e",fillcolor="#ffffff",fontsize=11];
+ edge [color="#47647d",fontname="DejaVu Sans",fontsize=10];
+ a [label="18:01–18:03 UTC\n5 login failures\nE004–E008"];
+ b [label="F001 · Medium\nBurst threshold met",fillcolor="#fff0cf"];
+ c [label="18:03:30–18:04\n2 more failures\nE009–E010"];
+ d [label="18:04:30\nLogin success E012"];
+ e [label="F002 · High\nInvestigate account\nNo compromise proven",fillcolor="#ffd8cf"];
+ f [label="18:04:40\nRejected input E013"];
+ g [label="F003 · Medium\nReview input controls",fillcolor="#fff0cf"];
+ a -> b -> c -> d -> e -> f -> g;
+}

@@ -1,0 +1,24 @@
+test_filter (test_lab.FlaskTests.test_filter) ... skipped 'Flask dependency unavailable'
+test_headers (test_lab.FlaskTests.test_headers) ... skipped 'Flask dependency unavailable'
+test_health_and_no_writes (test_lab.FlaskTests.test_health_and_no_writes) ... skipped 'Flask dependency unavailable'
+test_input_validation (test_lab.FlaskTests.test_input_validation) ... skipped 'Flask dependency unavailable'
+test_missing_db (test_lab.FlaskTests.test_missing_db) ... skipped 'Flask dependency unavailable'
+test_page (test_lab.FlaskTests.test_page) ... skipped 'Flask dependency unavailable'
+test_dashboard_filter (test_lab.InvestigationTests.test_dashboard_filter) ... ok
+test_database_missing_not_created (test_lab.InvestigationTests.test_database_missing_not_created) ... ok
+test_duplicate_rejected (test_lab.InvestigationTests.test_duplicate_rejected) ... ok
+test_expected_findings (test_lab.InvestigationTests.test_expected_findings) ... ok
+test_expired_burst (test_lab.InvestigationTests.test_expired_burst) ... ok
+test_followup_expires (test_lab.InvestigationTests.test_followup_expires) ... ok
+test_inclusive_window (test_lab.InvestigationTests.test_inclusive_window) ... ok
+test_invalid_filter_rejected (test_lab.InvestigationTests.test_invalid_filter_rejected) ... ok
+test_invalid_timestamp (test_lab.InvestigationTests.test_invalid_timestamp) ... ok
+test_malformed_json_rejected (test_lab.InvestigationTests.test_malformed_json_rejected) ... ok
+test_nonfictional_source_rejected (test_lab.InvestigationTests.test_nonfictional_source_rejected) ... ok
+test_rerun_idempotent (test_lab.InvestigationTests.test_rerun_idempotent) ... ok
+test_unsorted_input (test_lab.InvestigationTests.test_unsorted_input) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.129s
+
+OK (skipped=6)

@@ -1,0 +1,29 @@
+digraph lab {
+ graph [rankdir=TB, bgcolor="#f4f7fa", pad=0.3, nodesep=0.45, ranksep=0.55, fontname="DejaVu Sans", labelloc=t, label="Secure SOC-to-DevSecOps Incident Lab", fontsize=22];
+ node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#41617e", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#47647d"];
+ gen [label="Python fixture generator\n15 fictional events",fillcolor="#d9ebe8"];
+ logs [label="JSONL telemetry\nDocumentation-only IPs"];
+ ingest [label="Python validation + correlation\n5 failures / 5 min"];
+ wazuh [label="Optional Wazuh manager + agent\nPer-event alerts (pending)",style="rounded,filled,dashed",fillcolor="#fff0cf"];
+ db [label="SQLite evidence store\nEvents + findings"];
+ json [label="Evidence JSON + SQL output"];
+ app [label="Flask read-only dashboard\nLoopback:8080 (pending runtime)"];
+ report [label="Incident report + risk register"];
+ repo [label="GitHub pull request\nReview fixes + test evidence",fillcolor="#d9ebe8"];
+ scan [label="CI + CodeQL + Dependabot\nRemote checks (pending)",style="rounded,filled,dashed",fillcolor="#fff0cf"];
+ gen -> logs;
+ logs -> ingest;
+ logs -> wazuh [style=dashed,label="optional replay"];
+ ingest -> db;
+ ingest -> json;
+ db -> app;
+ db -> json [label="SQL"];
+ json -> report;
+ wazuh -> report [style=dashed,label="screenshots"];
+ report -> repo;
+ repo -> scan [style=dashed];
+ scan -> repo [style=dashed,label="review"];
+ {rank=same; ingest; wazuh}
+ {rank=same; app; json}
+}

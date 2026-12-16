@@ -1,0 +1,27 @@
+
+source_ip | events | failures
+198.51.100.23 | 10 | 8
+192.0.2.10 | 3 | 1
+203.0.113.8 | 2 | 1
+
+event_id | timestamp | source_ip | recent_failures
+E008 | 2026-12-01T18:03:00Z | 198.51.100.23 | 5
+E009 | 2026-12-01T18:03:30Z | 198.51.100.23 | 6
+E010 | 2026-12-01T18:04:00Z | 198.51.100.23 | 7
+
+event_id | timestamp | user | event_type | outcome
+E004 | 2026-12-01T18:01:00Z | demo-admin | login | failure
+E005 | 2026-12-01T18:01:30Z | demo-admin | login | failure
+E006 | 2026-12-01T18:02:00Z | demo-admin | login | failure
+E007 | 2026-12-01T18:02:30Z | demo-admin | login | failure
+E008 | 2026-12-01T18:03:00Z | demo-admin | login | failure
+E009 | 2026-12-01T18:03:30Z | demo-admin | login | failure
+E010 | 2026-12-01T18:04:00Z | demo-admin | login | failure
+E012 | 2026-12-01T18:04:30Z | demo-admin | login | success
+E013 | 2026-12-01T18:04:40Z | demo-admin | input_validation | rejected
+E015 | 2026-12-01T18:12:00Z | demo-admin | login | failure
+
+finding_id | rule | severity | timestamp | source_ip | evidence_ids
+F001 | AUTH_BURST | medium | 2026-12-01T18:03:00Z | 198.51.100.23 | ["E004", "E005", "E006", "E007", "E008"]
+F002 | SUCCESS_AFTER_BURST | high | 2026-12-01T18:04:30Z | 198.51.100.23 | ["E004", "E005", "E006", "E007", "E008", "E009", "E010", "E012"]
+F003 | INPUT_REJECTED | medium | 2026-12-01T18:04:40Z | 198.51.100.23 | ["E013"]

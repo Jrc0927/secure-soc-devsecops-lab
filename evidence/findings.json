@@ -1,0 +1,51 @@
+{
+  "synthetic": true,
+  "input_sha256": "e8389a2ef5d71eebfe42931883227cbbb83e947f6efaab83776a949e312dc803",
+  "event_count": 15,
+  "findings": [
+    {
+      "finding_id": "F001",
+      "rule": "AUTH_BURST",
+      "severity": "medium",
+      "timestamp": "2026-12-01T18:03:00Z",
+      "source_ip": "198.51.100.23",
+      "evidence_ids": [
+        "E004",
+        "E005",
+        "E006",
+        "E007",
+        "E008"
+      ],
+      "description": "Five or more failures from one source in five minutes."
+    },
+    {
+      "finding_id": "F002",
+      "rule": "SUCCESS_AFTER_BURST",
+      "severity": "high",
+      "timestamp": "2026-12-01T18:04:30Z",
+      "source_ip": "198.51.100.23",
+      "evidence_ids": [
+        "E004",
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010",
+        "E012"
+      ],
+      "description": "Success following repeated failures; investigate, do not assume compromise."
+    },
+    {
+      "finding_id": "F003",
+      "rule": "INPUT_REJECTED",
+      "severity": "medium",
+      "timestamp": "2026-12-01T18:04:40Z",
+      "source_ip": "198.51.100.23",
+      "evidence_ids": [
+        "E013"
+      ],
+      "description": "Synthetic rejected input; no injection or exploitation demonstrated."
+    }
+  ]
+}
